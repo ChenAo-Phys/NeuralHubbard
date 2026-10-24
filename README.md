@@ -2,7 +2,7 @@
 
 Ao Chen, Johnnie Gray, Si-Jing Du, Garnet Kin-Lic Chan (California Institute of Technology)
 
-**Paper:** arXiv: TBD
+**Paper:** arXiv:2610.30321
 
 We study the two-dimensional Hubbard model at U = 8 and 1/8 hole doping, with t' = 0 and
 t' = -0.2, using three neural-network variational wavefunctions: a BCS backflow, a Pfaffian
@@ -99,7 +99,7 @@ t' = -0.2 BCS backflow of the paper is from Rende et al. (arXiv:2608.12465) and 
 @article{Chen2026ExtremeCompetition,
   title   = {Extreme competition between stripes and superconductivity in the hole-doped Hubbard model},
   author  = {Chen, Ao and Gray, Johnnie and Du, Si-Jing and Chan, Garnet Kin-Lic},
-  journal = {arXiv preprint arXiv:TBD},
+  journal = {arXiv preprint arXiv:2610.30321},
   year    = {2026}
 }
 ```
