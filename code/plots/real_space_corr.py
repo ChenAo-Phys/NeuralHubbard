@@ -1,7 +1,7 @@
-"""Regenerate the real-space correlation figures S12-S21 from data/.
+"""Regenerate the real-space correlation figures S12-S26 from data/.
 
 Each figure shows C_s, 50 C_c and 100 C_p along r = (r, 0) and r = (0, r); markers outside the
-fixed y window of each t' are omitted. Select figures by number, e.g. S12 S21 (default: all).
+fixed y window of each t' are omitted. Select figures by number, e.g. S12 S26 (default: all).
 """
 
 import argparse
@@ -48,6 +48,8 @@ def draw(folder, outdir):
     for ax, d, title in zip(axes, "xy", titles):
         ax.axhline(0, color="#b0b0b0", lw=0.8, zorder=0)
         for key, scale, label, color, marker, ms, z, r0 in CURVES:
+            if key == "Cp" and folder.name.endswith("_nngpeps"):
+                color = "#8b4de8"
             v = scale * cuts[f"{key}_{d}"][r0:]
             if np.isnan(v).all():  # no C_p for this state
                 continue
@@ -55,7 +57,8 @@ def draw(folder, outdir):
             show = np.abs(v) <= 0.97 * ywin
             ax.plot(R[r0:], v, color=color, lw=1.2, alpha=0.5, zorder=1)
             ax.errorbar(R[r0:][show], v[show], e[show], ls="none", marker=marker, ms=ms, capsize=2,
-                        color=color, mew=1.5, zorder=z, label=label)
+                        color=color, mew=1.0 if folder.name.endswith("_nngpeps") else 1.5,
+                        zorder=z, label=label)
         ax.set_ylim(-ywin, ywin)
         ax.set_xlabel(r"$r$")
         ax.set_xlim(-0.5, half + 0.5)
@@ -75,7 +78,7 @@ def draw(folder, outdir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("figures", nargs="*", help="figure numbers, e.g. S12 S21 (default: all)")
+    parser.add_argument("figures", nargs="*", help="figure numbers, e.g. S12 S26 (default: all)")
     parser.add_argument("--outdir", type=Path, default=HERE / "output")
     args = parser.parse_args()
 

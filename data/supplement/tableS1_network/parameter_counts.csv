@@ -1,6 +1,6 @@
 # Table S1: parameter counts of the released weights (weights/<state>.eqx) and of the benchmark states of Figs. S4 and S5
 # N_p = number of float32 parameters in the checkpoint = N_p_cnn + head + W + scalars + padding
-# N_p_cnn = embedding + conv_weights + conv_biases (16 residual blocks); W = pairing weights (N x 64 BCS, 3 x N x 32 Pfaffian)
+# N_p_cnn = embedding + conv_weights + conv_biases (16 residual blocks; 24 for `tp0_L16_nngpeps`, N_v = 4); W = pairing weights (N x 64 BCS, 3 x N x 32 Pfaffian)
 # scalars: envelope decay theta (both backflows) and nearest-neighbor d-wave amplitude (BCS only)
 # padding: zero-valued, unused parameters that round N_p up to a multiple of 4096
 # benchmark_figS5_nnfpeps uses a per-site embedding (512 x 4 x 8 x 8); the production NN-fPEPS shares it over sites (512 x 4)
@@ -18,3 +18,11 @@ tpm02_L32_nnfpeps,nnfpeps,32,4470784,2048,4456448,12288,0,0,0,0,4470784
 benchmark_figS4_bcs,bcs,8,1181888,256,1179648,1984,8192,4096,2,1854,1196032
 benchmark_figS5_pfaffian,pfaffian,8,1181952,256,1179648,2048,0,6144,1,3839,1191936
 benchmark_figS5_nnfpeps,nnfpeps,8,4599808,131072,4456448,12288,0,0,0,0,4599808
+tp0_L16_nngpeps,nngpeps,16,10120491,612,10112688,7191,23562,0,0,0,10144053
+tp0_L16_nngpeps_nv3,nngpeps,16,2388113,364,2384928,2821,8372,0,0,0,2396485
+tp0_L32_nngpeps,nngpeps,32,2388113,364,2384928,2821,8372,0,0,0,2396485
+tpm02_L12_nngpeps,nngpeps,12,2388113,364,2384928,2821,8372,0,0,0,2396485
+tpm02_L16_nngpeps,nngpeps,16,2388113,364,2384928,2821,8372,0,0,0,2396485
+tpm02_L24_nngpeps_init12,nngpeps,24,2388113,364,2384928,2821,8372,0,0,0,2396485
+tpm02_L24_nngpeps_init16,nngpeps,24,2388113,364,2384928,2821,8372,0,0,0,2396485
+tpm02_L32_nngpeps,nngpeps,32,2388113,364,2384928,2821,8372,0,0,0,2396485

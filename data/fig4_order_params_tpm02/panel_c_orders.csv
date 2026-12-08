@@ -5,9 +5,16 @@ BCS backflow,literature,"Rende_arxiv26_SBP, Fig. 4 inset (digitized)",20,0.05000
 BCS backflow,literature,"Rende_arxiv26_SBP, Fig. 4 inset (digitized)",24,0.041667,0.0294,0.0015,8.64360e-04,8.82e-05,,,,1,1,0,
 BCS backflow,literature,Rende_arxiv26_SBP; M2_str from the <S_0.S_r> table of the 12x12 state provided by the authors,12,0.083333,,,,,0.012504,4e-06,pi/6,0,0,1,
 BCS backflow,literature,"Rende_arxiv26_SBP, Fig. 5 spin-correlation map (digitized)",24,0.041667,,,,,0.00302,3e-05,pi/6,0,0,1,
+BCS backflow,literature,"Rende_arxiv26_SBP, Fig. 5 spin-correlation map (digitized)",24,0.041667,,,,,0.0028,3e-05,pi/4,0,0,0,
 NN-fPEPS,this work,,16,0.062500,0.015046,0.00083,2.26382e-04,2.50e-05,0.01378,2.3e-05,pi/4,1,0,1,tpm02_L16_nnfpeps
 NN-fPEPS,this work,,32,0.031250,0.011661,0.000333,1.35979e-04,7.77e-06,0.011879,3e-06,pi/4,1,0,1,tpm02_L32_nnfpeps
 Pfaffian backflow,this work,,16,0.062500,0.020917,0.000391,4.37521e-04,1.64e-05,0.011789,9e-06,pi/4,1,0,1,tpm02_L16_pfaffian
 Pfaffian backflow,this work,,24,0.041667,0.015877,0.000309,2.52079e-04,9.81e-06,0.009982,5e-06,pi/4,1,0,1,tpm02_L24_pfaffian
 Pfaffian backflow,this work,,32,0.031250,0.014657,0.000504,2.14828e-04,1.48e-05,0.009363,4e-06,pi/4,1,0,1,tpm02_L32_pfaffian
+NN-GPEPS (L=6n),this work,,12,0.083333,0.032788,0.000783,0.001075021489023552,5.1357418225789093e-05,0.013395539624822247,1.6337843452494537e-05,pi/6,1,1,1,tpm02_L12_nngpeps
+NN-GPEPS (L=8n),this work,,16,0.062500,0.018389,0.000387,0.00033816367338005516,1.4232140394461209e-05,0.012387057336138497,1.1410111192150742e-05,pi/4,1,0,1,tpm02_L16_nngpeps
+NN-GPEPS (L=8n),this work,,24,0.041667,0.015272,0.000547,0.00023323806304604547,1.6716873651251444e-05,0.009985797878411128,5.02318189239439e-06,pi/4,1,0,1,tpm02_L24_nngpeps_init16
+NN-GPEPS (L=6n),this work,,24,0.041667,0.027385,0.000412,0.0007499432321283102,2.2556154069977393e-05,0.003283007446594392,5.788224979558865e-06,pi/6,1,0,1,tpm02_L24_nngpeps_init12
+NN-GPEPS (L=6n),this work,,24,0.041667,0.027385,0.000412,0.0007499432321283102,2.2556154069977393e-05,0.0034846586369476685,6.681994508252639e-06,pi/4,0,0,0,tpm02_L24_nngpeps_init12
+NN-GPEPS (L=8n),this work,,32,0.031250,0.015484,0.000408,0.00023974365690252283,1.2626644600777661e-05,0.00904140911461281,5.161491839615966e-06,pi/4,1,0,1,tpm02_L32_nngpeps
 CP-AFQMC,literature,"Xu_Science24_Hubbard, SM (thermodynamic limit)",inf,0,0.017,0.003,2.89000e-04,1.02e-04,,,,1,1,0,

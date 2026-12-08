@@ -1,5 +1,5 @@
 {
- "table": "Table S1: settings of the two residual CNNs of Fig. S1",
+ "table": "Table S1: settings of the residual CNNs of Fig. S1",
  "networks": {
   "bottleneck": {
    "used_by": [
@@ -43,6 +43,31 @@
     65,
     65
    ]
+  },
+  "gaussian_normal": {
+   "used_by": [
+    "NN-GPEPS"
+   ],
+   "output_per_site": "C = m(m-1)/2, m=2+4Nv; skew-symmetric Gaussian tensor pairing matrix",
+   "residual_block": "normal",
+   "width_C": 91,
+   "padding_channels": 92,
+   "number_of_blocks": 16,
+   "weights_per_block": 149058,
+   "weights_per_block_formula": "2 x 9 C^2 (biases not included)",
+   "parameters": 2396485,
+   "receptive_field": [
+    65,
+    65
+   ],
+   "head": "Affine 1x1 convolution C -> m(m-1)/2",
+   "Nv4_variant": {
+    "Nv": 4,
+    "width_C": 153,
+    "padding_channels": 160,
+    "number_of_blocks": 24,
+    "parameters": 10144053
+   }
   }
  },
  "shared": {

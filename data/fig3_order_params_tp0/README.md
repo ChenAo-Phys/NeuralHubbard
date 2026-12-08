@@ -9,6 +9,9 @@
 | `panel_c_orders.csv` | (c) | `Delta_SC`, `Delta_SC2` (the figure shows 10 Delta_SC^2) and `M2_str` at wavevector `q` |
 | `panel_c_fits.csv` | (c) | weighted fits y = a + b / L^p over `L_used`: `intercept` = a, `intercept_err_drawn` scaled by sqrt(chi2/dof) when that exceeds 1, `Delta_SC_TDL` = sqrt(intercept) |
 
+The flag columns `plotted`, `Delta_plotted`, `M2_plotted`, `Delta_err_drawn` and `plateau_drawn` are 1 for
+the rows and error bars the figure draws and 0 for data kept but not drawn.
+
 Literature: ACE, SCALE (`Gu_PRX-Intelligence_SCALE`) and HFPS (`Roth_arxiv25_HubbardSC`).
 `PEPS (extrapolated)` is the pure fPEPS estimate of Fig. S10. The BCS backflow M2_str is fitted in
 1/L^2, all others in 1/L. The 16x16 BCS backflow energy is measured on the released weights (step

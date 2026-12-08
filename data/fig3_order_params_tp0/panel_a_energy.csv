@@ -9,3 +9,5 @@ NN-fPEPS,this work,,32,1024,-0.756771484375,1.3e-05,0.0346,4.4e-04,tp0_L32_nnfpe
 BCS backflow,this work,,16,256,-0.7587780078125,2.2e-05,0.0255,2.0e-03,tp0_L16_bcs,1,0
 BCS backflow,this work,,32,1024,-0.756167,1.1e-05,0.0460,9.6e-03,tp0_L32_bcs,1,0
 Pfaffian backflow,this work,,16,256,-0.75812998046875,6.4e-06,0.0259,2.1e-04,tp0_L16_pfaffian,1,0
+NN-GPEPS,this work,Chi_arxiv26_NNGPEPS (arXiv:2611.26604),16,256,-0.7601152088203662,1.1e-05,0.01287,0.00024,tp0_L16_nngpeps,1,0
+NN-GPEPS,this work,,32,1024,-0.7591630364679531,5.2e-06,0.01323,0.00017,tp0_L32_nngpeps,1,0

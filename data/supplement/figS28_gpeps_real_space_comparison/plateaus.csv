@@ -1,0 +1,8 @@
+# Fig. S28(c): horizontal segments from r_min = L sqrt(2)/4 to r_max = L/sqrt(2) at the plateau Delta_SC^2
+# NN-GPEPS: mean C_p over displacement vectors with |r| >= r_min; BCS backflow: Fig. 4 data of data/fig4_order_params_tpm02
+ansatz,state,L,r_min,r_max,Delta_SC2,Delta_SC2_err
+NN-GPEPS,tpm02_L12_nngpeps,12,4.242641,8.485281,0.001075021489023552,5.1357418225789093e-05
+NN-GPEPS,tpm02_L24_nngpeps_init16,24,8.485281,16.970563,0.00023323806304604547,1.6716873651251444e-05
+NN-GPEPS,tpm02_L24_nngpeps_init12,24,8.485281,16.970563,0.0007499432321283102,2.2556154069977393e-05
+BCS backflow,,12,4.242641,8.485281,1.27235e-03,7.13e-05
+BCS backflow,,24,8.485281,16.970563,8.64360e-04,8.82e-05

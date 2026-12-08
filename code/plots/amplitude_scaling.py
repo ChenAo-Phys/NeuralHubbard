@@ -26,6 +26,7 @@ SERIES = [
     ("pfaffian_us", "Pfaffian", "#1baf7a", "^"),
     ("fpeps_us", "fPEPS", "#eda100", "D"),
     ("fpeps_trans_us", "fPEPS (trans)", "#eb6834", "v"),
+    ("gpeps_us", "GPEPS", "#8b4de8", "s"),
 ]
 
 

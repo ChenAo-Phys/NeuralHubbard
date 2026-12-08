@@ -1,0 +1,52 @@
+{
+  "states": [
+    {
+      "state": "tp0_L16_nngpeps",
+      "Nv": 4,
+      "delay_slots": 32,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tp0_L16_nngpeps_nv3",
+      "Nv": 3,
+      "delay_slots": 32,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tp0_L32_nngpeps",
+      "Nv": 3,
+      "delay_slots": 40,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tpm02_L12_nngpeps",
+      "Nv": 3,
+      "delay_slots": 24,
+      "spin_inversion_eigenvalue": -1
+    },
+    {
+      "state": "tpm02_L16_nngpeps",
+      "Nv": 3,
+      "delay_slots": 20,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tpm02_L24_nngpeps_init12",
+      "Nv": 3,
+      "delay_slots": 64,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tpm02_L24_nngpeps_init16",
+      "Nv": 3,
+      "delay_slots": 64,
+      "spin_inversion_eigenvalue": 1
+    },
+    {
+      "state": "tpm02_L32_nngpeps",
+      "Nv": 3,
+      "delay_slots": 40,
+      "spin_inversion_eigenvalue": 1
+    }
+  ]
+}

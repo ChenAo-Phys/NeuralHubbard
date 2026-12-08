@@ -1,0 +1,15 @@
+# Table S5: energy per site, pairing plateau and stripe spin order at t'=-0.2, U=8, 1/8 doping (SM Sec. IX)
+# E_per_site, Delta_SC2_x1e3 (= 10^3 Delta_SC^2), M2_str: as printed, with last-digit uncertainties in parentheses
+# *_unrounded and *_err: the same NN-GPEPS quantities before rounding (64 sweeps of 8192 samples each)
+# q_over_pi: stripe wavevector of M2_str; every 24x24 state is listed at q = pi/6 and pi/4
+L,state_label,state,origin,E_per_site,Delta_SC2_x1e3,M2_str,q_over_pi,E_per_site_unrounded,E_per_site_err,Delta_SC2_unrounded,Delta_SC2_err,M2_str_unrounded,M2_str_err,source
+12,NN-GPEPS,tpm02_L12_nngpeps,this work,-0.745833(22),1.075(51),0.013396(16),1/6,-0.7458332422252675,2.16e-05,0.001075021489023552,5.14e-05,0.013395539624822247,1.63e-05,data/fig4_order_params_tpm02
+12,BCS backflow,,literature,-0.744250(10),1.272(71),0.012504(4),1/6,,,,,,,"Rende_arxiv26_SBP: energy Table I, Delta_SC^2 digitized from Fig. 4 inset, M2_str from <S_0.S_r> data provided by the authors"
+24,NN-GPEPS (L=8n),tpm02_L24_nngpeps_init16,this work,-0.746578(9),0.233(17),0.0023952(47),1/6,-0.7465776797707804,8.97e-06,0.00023323806304604547,1.67e-05,0.0023952133450394274,4.68e-06,data/fig4_order_params_tpm02
+24,NN-GPEPS (L=8n),tpm02_L24_nngpeps_init16,this work,-0.746578(9),0.233(17),0.0099858(50),1/4,-0.7465776797707804,8.97e-06,0.00023323806304604547,1.67e-05,0.009985797878411128,5.02e-06,data/fig4_order_params_tpm02
+24,NN-GPEPS (L=6n),tpm02_L24_nngpeps_init12,this work,-0.745005(11),0.750(23),0.0032830(58),1/6,-0.7450047079487881,1.15e-05,0.0007499432321283102,2.26e-05,0.003283007446594392,5.79e-06,data/fig4_order_params_tpm02
+24,NN-GPEPS (L=6n),tpm02_L24_nngpeps_init12,this work,-0.745005(11),0.750(23),0.0034847(67),1/4,-0.7450047079487881,1.15e-05,0.0007499432321283102,2.26e-05,0.0034846586369476685,6.68e-06,data/fig4_order_params_tpm02
+24,BCS backflow,,literature,-0.743970(10),0.864(88),0.003020(30),1/6,,,,,,,"Rende_arxiv26_SBP: energy Table I, Delta_SC^2 digitized from Fig. 4 inset, M2_str digitized from Fig. 5"
+24,BCS backflow,,literature,-0.743970(10),0.864(88),0.002800(30),1/4,,,,,,,"Rende_arxiv26_SBP: energy Table I, Delta_SC^2 digitized from Fig. 4 inset, M2_str digitized from Fig. 5; uncertainty from the x/y difference of the digitized map"
+24,Pfaffian backflow,tpm02_L24_pfaffian,this work,-0.745849(9),0.2521(98),0.0023565(33),1/6,,,,,,,"this work, released state tpm02_L24_pfaffian; M2_str at q = pi/6 from real_space_corr/figS22_real_space_corr_tpm02_24x24_pfaffian"
+24,Pfaffian backflow,tpm02_L24_pfaffian,this work,-0.745849(9),0.2521(98),0.009982(5),1/4,,,,,,,"this work, released state tpm02_L24_pfaffian"

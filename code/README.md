@@ -58,9 +58,11 @@ of `load_state`) are sized for one 80 GB GPU; lower them on smaller GPUs.
 ## Figures
 
 Each script in `plots/` writes PDF files to `code/plots/output/`, or to `--outdir DIR`.
-`order_params.py` makes Figs. 3 and 4 and `real_space_corr.py` Figs. S12-S21 (select some with
-e.g. `S12 S21`). The other scripts are named after the data folder of their figure (Figs. S4-S7
-and S11); `zero_variance_extrapolation.py` also prints the extrapolated E0/N.
+`order_params.py` makes Figs. 3 and 4, `real_space_corr.py` Figs. S12-S26 (select some with
+e.g. `S12 S26`), `gpeps_training_L24.py` Fig. S27 and `gpeps_real_space_comparison.py` Fig. S28.
+The other scripts are named after the data folder of their figure (Figs. S4-S7 and S11);
+`zero_variance_extrapolation.py` also prints the extrapolated E0/N.
+Figs. 3(b) and 4(b) omit the determinant backflow curve, whose data are not public.
 
 ## NN-fPEPS module
 
